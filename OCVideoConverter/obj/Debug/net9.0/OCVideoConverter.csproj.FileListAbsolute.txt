@@ -1,0 +1,14 @@
+F:\game\mc\GTNH\OC video\OCVideoConverter\bin\Debug\net9.0\OCVideoConverter.exe
+F:\game\mc\GTNH\OC video\OCVideoConverter\bin\Debug\net9.0\OCVideoConverter.deps.json
+F:\game\mc\GTNH\OC video\OCVideoConverter\bin\Debug\net9.0\OCVideoConverter.runtimeconfig.json
+F:\game\mc\GTNH\OC video\OCVideoConverter\bin\Debug\net9.0\OCVideoConverter.dll
+F:\game\mc\GTNH\OC video\OCVideoConverter\bin\Debug\net9.0\OCVideoConverter.pdb
+F:\game\mc\GTNH\OC video\OCVideoConverter\obj\Debug\net9.0\OCVideoConverter.GeneratedMSBuildEditorConfig.editorconfig
+F:\game\mc\GTNH\OC video\OCVideoConverter\obj\Debug\net9.0\OCVideoConverter.AssemblyInfoInputs.cache
+F:\game\mc\GTNH\OC video\OCVideoConverter\obj\Debug\net9.0\OCVideoConverter.AssemblyInfo.cs
+F:\game\mc\GTNH\OC video\OCVideoConverter\obj\Debug\net9.0\OCVideoConverter.csproj.CoreCompileInputs.cache
+F:\game\mc\GTNH\OC video\OCVideoConverter\obj\Debug\net9.0\OCVideoConverter.dll
+F:\game\mc\GTNH\OC video\OCVideoConverter\obj\Debug\net9.0\refint\OCVideoConverter.dll
+F:\game\mc\GTNH\OC video\OCVideoConverter\obj\Debug\net9.0\OCVideoConverter.pdb
+F:\game\mc\GTNH\OC video\OCVideoConverter\obj\Debug\net9.0\OCVideoConverter.genruntimeconfig.cache
+F:\game\mc\GTNH\OC video\OCVideoConverter\obj\Debug\net9.0\ref\OCVideoConverter.dll
